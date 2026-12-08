@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjeet0728U/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Ranjeet0728U/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ranjeet0728U/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2256-minimum-average-difference](https://github.com/Ranjeet0728U/leetcode/tree/master/2256-minimum-average-difference) |
 | [2454-next-greater-element-iv](https://github.com/Ranjeet0728U/leetcode/tree/master/2454-next-greater-element-iv) |
 | [2540-minimum-common-value](https://github.com/Ranjeet0728U/leetcode/tree/master/2540-minimum-common-value) |
 | [2574-left-and-right-sum-differences](https://github.com/Ranjeet0728U/leetcode/tree/master/2574-left-and-right-sum-differences) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Ranjeet0728U/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/Ranjeet0728U/leetcode/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/Ranjeet0728U/leetcode/tree/master/2485-find-the-pivot-integer) |
 | [2574-left-and-right-sum-differences](https://github.com/Ranjeet0728U/leetcode/tree/master/2574-left-and-right-sum-differences) |
 ## Bracket Sequences
