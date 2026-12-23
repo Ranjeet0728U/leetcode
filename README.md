@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Ranjeet0728U/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Ranjeet0728U/leetcode/tree/master/2540-minimum-common-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Ranjeet0728U/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ranjeet0728U/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Ranjeet0728U/leetcode/tree/master/3731-find-missing-elements) |
 | [3866-first-unique-even-element](https://github.com/Ranjeet0728U/leetcode/tree/master/3866-first-unique-even-element) |
 ## Stack
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjeet0728U/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2454-next-greater-element-iv](https://github.com/Ranjeet0728U/leetcode/tree/master/2454-next-greater-element-iv) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ranjeet0728U/leetcode/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ranjeet0728U/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Ranjeet0728U/leetcode/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/Ranjeet0728U/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/Ranjeet0728U/leetcode/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [3498-reverse-degree-of-a-string](https://github.com/Ranjeet0728U/leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ranjeet0728U/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ranjeet0728U/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ranjeet0728U/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/Ranjeet0728U/leetcode/tree/master/0692-top-k-frequent-words) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ranjeet0728U/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3866-first-unique-even-element](https://github.com/Ranjeet0728U/leetcode/tree/master/3866-first-unique-even-element) |
 ## Tree
 |  |
@@ -290,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Ranjeet0728U/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ranjeet0728U/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Ranjeet0728U/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ranjeet0728U/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Reservoir Sampling
 |  |
 | ------- |
